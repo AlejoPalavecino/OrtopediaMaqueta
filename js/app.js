@@ -284,7 +284,7 @@
     <aside class="panel" role="dialog" aria-label="Pedido ${p.id}">
       <header class="panel-cabecera">
         <div>
-          <p class="tenue">Pedido ${p.id}, creado ${fecha(p.creado).toLowerCase()}</p>
+          <p class="panel-n">Pedido <b>${p.id}</b> creado ${fecha(p.creado).toLowerCase()}</p>
           <h2>${h(c.nombre)}</h2>
           <p><a href="#paciente-${pac.id}">${h(pac.nombre)}</a>${pac.tel ? `, ${h(pac.tel)}` : ''}</p>
         </div>
@@ -425,7 +425,7 @@
         const lista = activos.filter(f).sort((a, b) => a.prometido.localeCompare(b.prometido));
         return `<section class="columna-taller"><h2>${nombre} <span class="cuenta">${lista.length}</span></h2>
           ${lista.map((p) => `<article class="tarjeta" data-a="abrir-pedido" data-id="${p.id}">
-            <p class="tarjeta-titulo"><a href="#pedido-${p.id}">${h(S.paciente(p.pacienteId).nombre)}</a><span class="tenue">${p.id}</span></p>
+            <p class="tarjeta-titulo"><a href="#pedido-${p.id}">${h(S.paciente(p.pacienteId).nombre)}</a><span>${p.id}</span></p>
             <p>${h(S.prod(p).nombre)}</p>
             <p class="tarjeta-pie">${cuando(p)}
               <select class="campo chico" aria-label="Responsable del pedido ${p.id}" id="taller-resp-${p.id}" data-c="asignar" data-id="${p.id}">${EQUIPO.map((x) => `<option${x === p.responsable ? ' selected' : ''}>${x}</option>`).join('')}</select></p>
