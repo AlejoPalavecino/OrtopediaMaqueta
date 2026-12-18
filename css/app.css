@@ -154,6 +154,8 @@ form.en-linea { grid-template-columns: 1fr auto; }
 .lateral-nav a[aria-current] .cuenta.alerta { color: inherit; }
 .nav-pie { margin-top: auto; display: grid; gap: 2px; justify-items: start; }
 .nav-pie .btn { white-space: normal; text-align: left; justify-content: flex-start; }
+.autor { margin-top: 10px; padding: 10px 10px 0; border-top: 1px dashed var(--linea); font-size: 12.5px; color: var(--tenue); justify-self: stretch; }
+.autor strong { display: block; font: 600 15px var(--titulos); color: var(--tinta); }
 
 .principal { min-width: 0; padding: 0 28px 64px; max-width: 1280px; }
 .superior {
@@ -341,6 +343,8 @@ kbd { font: 500 12.5px var(--titulos); color: var(--tenue); border: 1px solid va
   .marca span { display: none; }
   .nav-pie { margin: 0 0 0 auto; display: flex; }
   .nav-pie .btn { white-space: nowrap; }
+  .autor { margin: 0; padding: 0 0 0 10px; border-top: 0; white-space: nowrap; align-self: center; }
+  .autor strong { display: inline; font-size: 13.5px; }
   .principal { padding: 0 16px 80px; }
   .buscador kbd { display: none; }
   .fila, .dos-columnas .fila, .filas-pacientes .fila, .filas-stock .fila, .filas-cobros .fila { grid-template-columns: minmax(0, 1fr) auto; }

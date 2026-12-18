@@ -709,6 +709,7 @@
         <div class="nav-pie">
           <button type="button" class="btn plano" data-a="tema">${icono(temaActual() === 'dark' ? 'sol' : 'luna')} ${temaActual() === 'dark' ? 'Modo claro' : 'Modo oscuro'}</button>
           <button type="button" class="btn plano" data-a="restablecer">Restablecer datos de ejemplo</button>
+          <p class="autor">Desarrollado por <strong>Innovación digital mza</strong></p>
         </div>
       </nav>
       <div class="principal">

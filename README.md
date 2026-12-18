@@ -2,6 +2,8 @@
 
 Maqueta navegable de un sistema de gestión para una ortopedia. Muestra el recorrido completo de un pedido: carga por dictado o receta, presupuesto, autorización de la obra social, medición, taller, prueba, entrega y cobro.
 
+Desarrollado por **Innovación digital mza**.
+
 ## Cómo abrirla
 
 Abrir `index.html` en el navegador. No necesita instalación ni servidor.
